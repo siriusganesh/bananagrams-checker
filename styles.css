@@ -28,6 +28,7 @@
   --navy: #13294b;
   --navy-deep: #c84113;
   --navy-soft: #c4e9f5;
+  --hover: #c84113;
   --rust: #c84113;
   --accent: #ff5f05;
   --rust-soft: #f4f4f4;
@@ -65,6 +66,7 @@
   --navy: #ff5f05;
   --navy-deep: #ffffff;
   --navy-soft: #0d1d34;
+  --hover: #ff5f05;
   --rust: #ff5f05;
   --accent: #ff5f05;
   --rust-soft: #0d1d34;
@@ -102,7 +104,7 @@ a {
   border-bottom: 1px solid var(--navy-soft);
   transition: border-color .12s ease, color .12s ease;
 }
-a:hover { color: var(--navy-deep); border-bottom-color: var(--navy-deep); }
+a:hover { color: var(--hover); border-bottom-color: var(--hover); }
 
 code, kbd, samp, pre, .mono { font-family: var(--font-mono); font-size: .92em; }
 
@@ -171,9 +173,9 @@ strong { color: var(--text-heading); font-weight: 700; }
   cursor: pointer;
 }
 .theme-toggle:hover {
-  border-color: var(--navy);
-  color: var(--navy);
-  background: var(--navy-soft);
+  border-color: var(--hover);
+  color: var(--hover);
+  background: var(--bg-tint);
 }
 .theme-toggle:focus-visible {
   outline: none;
@@ -247,7 +249,7 @@ nav.topnav a {
   color: var(--text-dim);
   letter-spacing: .04em;
 }
-nav.topnav a:hover { color: var(--navy); }
+nav.topnav a:hover { color: var(--hover); }
 
 /* ---------- Projects dropdown (mirrors siriusganesh.com toolbar) ---------- */
 nav.topnav .has-dropdown { position: relative; }
@@ -266,7 +268,7 @@ nav.topnav details > summary::after {
 }
 nav.topnav details[open] > summary::after { transform: rotate(180deg); }
 nav.topnav details > summary:hover,
-nav.topnav details[open] > summary { color: var(--navy); }
+nav.topnav details[open] > summary { color: var(--hover); }
 
 nav.topnav .dropdown-menu {
   position: absolute; top: calc(100% + .4rem); right: 0;
@@ -285,7 +287,7 @@ nav.topnav .dropdown-menu .is-current {
   transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
 }
 nav.topnav .dropdown-menu a:hover {
-  background: var(--navy-soft); border-color: var(--navy); color: var(--navy);
+  background: var(--bg-tint); border-color: var(--hover); color: var(--hover);
 }
 /* Current page marker is rendered as <span class="is-current"> rather than
    <a> so it doesn't fail the Lighthouse crawlable-anchors audit (anchors
@@ -306,7 +308,7 @@ nav.topnav .dropdown-menu .is-current .ext-arrow {
 nav.topnav .dropdown-menu .ext-arrow {
   font-size: .85em; color: var(--text-faint); margin-left: .15rem;
 }
-nav.topnav .dropdown-menu a:hover .ext-arrow { color: var(--navy); }
+nav.topnav .dropdown-menu a:hover .ext-arrow { color: var(--hover); }
 
 /* hero */
 .hero { padding-top: 3rem; padding-bottom: 1rem; }
@@ -473,9 +475,9 @@ button.word {
 }
 button.word:hover,
 button.word:focus-visible {
-  border-color: var(--navy);
-  color: var(--navy);
-  background: var(--navy-soft);
+  border-color: var(--hover);
+  color: var(--hover);
+  background: var(--bg-tint);
   outline: none;
 }
 button.word:active {
