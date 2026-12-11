@@ -453,7 +453,7 @@ function storedTheme() {
 
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
-  if (themeMeta) themeMeta.content = theme === "dark" ? "#000000" : "#ffffff";
+  if (themeMeta) themeMeta.content = theme === "dark" ? "#13294b" : "#ffffff";
   // The label names the destination, matching the icon the CSS draws.
   const label = `switch to ${theme === "dark" ? "light" : "dark"} theme`;
   themeBtn.setAttribute("aria-label", label);

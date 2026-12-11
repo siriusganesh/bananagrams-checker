@@ -1,15 +1,15 @@
 "use strict";
 
 // Bump when any cached file changes
-const CACHE_VERSION = "v11";
+const CACHE_VERSION = "v12";
 const CACHE_NAME = `bananagrams-${CACHE_VERSION}`;
 
 const PRECACHE = [
   "./",
   "./index.html",
-  "./styles.css?v=12",
+  "./styles.css?v=13",
   "./defn-lemma.js?v=1",
-  "./app.js?v=11",
+  "./app.js?v=12",
   "./worker.js",
   "./words.txt",
   "./fonts/ibm-plex-mono-400-latin.woff2",

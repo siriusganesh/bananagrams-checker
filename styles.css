@@ -18,19 +18,20 @@
 :root {
   color-scheme: light;
   --bg: #ffffff;
-  --bg-tint: #f2f4f8;
-  --text: #212326;
-  --text-heading: #40464c;
-  --text-dim: #626a73;
-  --text-faint: #626a73;
-  --border: #dde1e6;
-  --border-strong: #8b959e;
-  --navy: #750014;
-  --navy-deep: #52000e;
-  --navy-soft: #f1e6e8;
-  --rust: #750014;
-  --accent: #ff1423;
-  --rust-soft: #f1e6e8;
+  --bg-tint: #f4f4f4;
+  --text: #252525;
+  --text-heading: #13294b;
+  --text-dim: #707372;
+  --text-faint: #707372;
+  --border: #c6c7c6;
+  --border-strong: #8e9090;
+  --navy: #13294b;
+  --navy-deep: #c84113;
+  --navy-soft: #c4e9f5;
+  --hover: #c84113;
+  --rust: #c84113;
+  --accent: #ff5f05;
+  --rust-soft: #f4f4f4;
   --good: #1d6f3f;
   --good-soft: #dcefe2;
   /* Split out of the rules below so the dark theme can override them.
@@ -54,24 +55,25 @@
    is no duplicate prefers-color-scheme copy of the tokens. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #000000;
-  --bg-tint: #101213;
-  --text: #f2f4f8;
+  --bg: #13294b;
+  --bg-tint: #0d1d34;
+  --text: #ffffff;
   --text-heading: #ffffff;
-  --text-dim: #b8c2cc;
-  --text-faint: #8b959e;
-  --border: #40464c;
-  --border-strong: #626a73;
-  --navy: #ff1423;
-  --navy-deep: #ff6670;
-  --navy-soft: #330407;
-  --rust: #ff1423;
-  --accent: #ff1423;
-  --rust-soft: #330407;
+  --text-dim: #c6c7c6;
+  --text-faint: #8e9090;
+  --border: #4e5e78;
+  --border-strong: #7d899c;
+  --navy: #ff5f05;
+  --navy-deep: #ffffff;
+  --navy-soft: #0d1d34;
+  --hover: #ff5f05;
+  --rust: #ff5f05;
+  --accent: #ff5f05;
+  --rust-soft: #0d1d34;
   --good: #5cc98a;
   --good-soft: #16301f;
-  --on-accent: #000000;
-  --nav-bg: #000000e0;
+  --on-accent: #13294b;
+  --nav-bg: #13294be0;
   --shadow: rgba(0,0,0,.5);
 }
 
@@ -102,7 +104,7 @@ a {
   border-bottom: 1px solid var(--navy-soft);
   transition: border-color .12s ease, color .12s ease;
 }
-a:hover { color: var(--navy-deep); border-bottom-color: var(--navy-deep); }
+a:hover { color: var(--hover); border-bottom-color: var(--hover); }
 
 code, kbd, samp, pre, .mono { font-family: var(--font-mono); font-size: .92em; }
 
@@ -171,9 +173,9 @@ strong { color: var(--text-heading); font-weight: 700; }
   cursor: pointer;
 }
 .theme-toggle:hover {
-  border-color: var(--navy);
-  color: var(--navy);
-  background: var(--navy-soft);
+  border-color: var(--hover);
+  color: var(--hover);
+  background: var(--bg-tint);
 }
 .theme-toggle:focus-visible {
   outline: none;
@@ -247,7 +249,7 @@ nav.topnav a {
   color: var(--text-dim);
   letter-spacing: .04em;
 }
-nav.topnav a:hover { color: var(--navy); }
+nav.topnav a:hover { color: var(--hover); }
 
 /* ---------- Projects dropdown (mirrors siriusganesh.com toolbar) ---------- */
 nav.topnav .has-dropdown { position: relative; }
@@ -266,7 +268,7 @@ nav.topnav details > summary::after {
 }
 nav.topnav details[open] > summary::after { transform: rotate(180deg); }
 nav.topnav details > summary:hover,
-nav.topnav details[open] > summary { color: var(--navy); }
+nav.topnav details[open] > summary { color: var(--hover); }
 
 nav.topnav .dropdown-menu {
   position: absolute; top: calc(100% + .4rem); right: 0;
@@ -285,7 +287,7 @@ nav.topnav .dropdown-menu .is-current {
   transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
 }
 nav.topnav .dropdown-menu a:hover {
-  background: var(--navy-soft); border-color: var(--navy); color: var(--navy);
+  background: var(--bg-tint); border-color: var(--hover); color: var(--hover);
 }
 /* Current page marker is rendered as <span class="is-current"> rather than
    <a> so it doesn't fail the Lighthouse crawlable-anchors audit (anchors
@@ -306,7 +308,7 @@ nav.topnav .dropdown-menu .is-current .ext-arrow {
 nav.topnav .dropdown-menu .ext-arrow {
   font-size: .85em; color: var(--text-faint); margin-left: .15rem;
 }
-nav.topnav .dropdown-menu a:hover .ext-arrow { color: var(--navy); }
+nav.topnav .dropdown-menu a:hover .ext-arrow { color: var(--hover); }
 
 /* hero */
 .hero { padding-top: 3rem; padding-bottom: 1rem; }
@@ -473,9 +475,9 @@ button.word {
 }
 button.word:hover,
 button.word:focus-visible {
-  border-color: var(--navy);
-  color: var(--navy);
-  background: var(--navy-soft);
+  border-color: var(--hover);
+  color: var(--hover);
+  background: var(--bg-tint);
   outline: none;
 }
 button.word:active {
@@ -653,3 +655,7 @@ footer.page-footer {
 @media (max-width: 560px) {
   .defn-row { grid-template-columns: 1fr; gap: .15rem; }
 }
+
+/* Illinois neutrals: Storm (#707372) is 4.35:1 on Storm 95 (#f4f4f4), below AA for
+   small text. On gray surfaces in the light theme, dim and faint text uses Storm 10. */
+:root:not([data-theme="dark"]) :is(.verdict, .definition.missing, .definition.error) { --text-dim: var(--text); --text-faint: var(--text); }
