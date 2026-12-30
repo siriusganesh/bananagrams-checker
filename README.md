@@ -1,6 +1,6 @@
 # Bananagrams Word Checker
 
-Live site: https://siriusganesh.github.io/bananagrams-checker/
+Live site: https://bananagrams.siriusganesh.com/
 
 Type letters, hit **check**. The tool returns:
 
